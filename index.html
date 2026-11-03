@@ -401,9 +401,9 @@
     setTimeout(function () { tela.remove(); }, 650);
     coda.textContent = persone === 1 ? "persona ha pagato" : "persone hanno pagato";
     numeroSr.textContent = "che " + formatta(persone);
-    scrivi(persone === 1
-      ? "Quella persona sei tu."
-      : "Ci sei anche tu. Il numero si aggiorna ogni dieci minuti circa.");
+    // Come un gratta e vinci: chi scopre il numero ha vinto.
+    nota.innerHTML = "<strong>Congratulazioni!</strong> " +
+      (persone === 1 ? "Quella persona sei tu." : "Ci sei anche tu.");
     condividi.hidden = false;
     if (document.activeElement === mostra) condividi.focus({ preventScroll: true });
     mostra.hidden = true;
