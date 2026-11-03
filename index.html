@@ -60,8 +60,7 @@
     min-height: 100vh;
     min-height: 100svh;
     display: grid;
-    grid-template-rows: 1fr auto;
-    gap: 3rem;
+    align-content: center;
     padding:
       max(var(--margine), env(safe-area-inset-top))
       max(var(--margine), env(safe-area-inset-right))
@@ -76,8 +75,6 @@
     line-height: 1.45;
     -webkit-font-smoothing: antialiased;
   }
-
-  main { align-self: center; }
 
   h1 {
     margin: 0 0 0.45em;
@@ -182,16 +179,12 @@
     cursor: pointer;
   }
 
-  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
-
   :focus-visible {
     outline: 3px solid var(--bronzo);
     outline-offset: 4px;
     border-radius: 4px;
   }
   .bottone:focus-visible { border-radius: 999px; }
-
-  footer { font-size: 0.9375rem; }
 
   [hidden] { display: none !important; }
 
@@ -235,8 +228,8 @@
   </h1>
 
   <div class="azioni">
-    <!-- Il tuo Payment Link di Stripe va al posto del # qui sotto (https://buy.stripe.com/…). -->
-    <a class="bottone solo-bloccato" id="paga" href="#">Paga un euro</a>
+    <!-- Payment Link di Stripe. Dopo il pagamento deve rimandare qui con ?session_id={CHECKOUT_SESSION_ID}. -->
+    <a class="bottone solo-bloccato" id="paga" href="https://buy.stripe.com/28E8wO1O73EqdkyfAO9R600">Paga un euro</a>
     <button class="bottone" id="condividi" type="button" hidden>Condividi</button>
     <p class="nota">
       <span id="nota" aria-live="polite"><span class="solo-bloccato">Si paga su Stripe, poi torni qui e gratti la striscia.</span></span>
@@ -245,10 +238,6 @@
   </div>
   <noscript><p class="nota">Per grattare la striscia serve JavaScript.</p></noscript>
 </main>
-
-<footer>
-  <a href="https://github.com/andreramolivaz/paga1euro">Il codice è su GitHub</a>
-</footer>
 
 <script>
 (function () {

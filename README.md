@@ -17,7 +17,7 @@ Paga un euro per sapere quante persone hanno pagato un euro.
    ```
    https://andreramolivaz.github.io/paga1euro/?session_id={CHECKOUT_SESSION_ID}
    ```
-2. **Link nel sito.** In `index.html` metti il link (`https://buy.stripe.com/…`) al posto del `#` nel bottone `id="paga"`.
+2. **Link nel sito.** Il link è già nel bottone `id="paga"` di `index.html` (`https://buy.stripe.com/28E8wO1O73EqdkyfAO9R600`, modalità live). Se crei un altro Payment Link, sostituiscilo lì.
 3. **Chiave in sola lettura.** In Stripe, tra le chiavi API, crea una chiave limitata con due soli permessi in lettura: *Checkout Sessions* e *Payment Links*.
 4. **Secret su GitHub.** Settings → Secrets and variables → Actions → New repository secret, nome `STRIPE_KEY`, valore la chiave `rk_…`.
 
